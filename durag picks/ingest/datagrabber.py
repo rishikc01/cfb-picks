@@ -28,7 +28,7 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
-YEAR = 2025
+YEAR = 2022
 RAW_DIR = Path(__file__).resolve().parents[1] / "data" / str(YEAR) / "raw"
 RAW_DIR.mkdir(parents=True, exist_ok=True)
 
